@@ -1,0 +1,70 @@
+/* =====================================================
+   style.css - CSS tambahan untuk RM Salero Minang
+   Bootstrap mengatur hampir semua tampilan; file ini hanya
+   untuk hal yang tidak ada di Bootstrap.
+   ===================================================== */
+
+/* ---------- WARNA TEMA (merah marun & emas songket) ---------- */
+:root {
+    --warna-utama: #8a1c12;
+    --warna-kedua: #fbf3e0;
+    --warna-emas: #e3b23c;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand { font-family: "Alegreya", Georgia, serif; }
+body { background-color: var(--warna-kedua); }
+
+.bg-tema { background-color: var(--warna-utama) !important; }
+.btn-tema { background-color: var(--warna-utama); border-color: var(--warna-utama); color: #fff; }
+.btn-tema:hover { filter: brightness(0.9); color: #fff; }
+
+/* ---------- NAVBAR ---------- */
+.navbar-padang { background-color: var(--warna-kedua); border-bottom: 3px solid var(--warna-emas); }
+.navbar-padang .nav-link.active { color: var(--warna-utama); font-weight: 700; }
+.navbar-padang .nav-link:hover { color: var(--warna-utama); }
+
+/* Garis hiasan bermotif songket (belah ketupat emas di atas marun) */
+.songket {
+    height: 14px;
+    background-color: var(--warna-utama);
+    background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='14'><path d='M14 1 L25 7 L14 13 L3 7Z' fill='none' stroke='%23e3b23c' stroke-width='1.5'/></svg>");
+    background-size: 28px 14px;
+}
+
+/* ---------- HERO / BANNER (beranda) ---------- */
+.hero {
+    min-height: 60vh;
+    background-image:
+        linear-gradient(rgba(40, 8, 4, 0.55), rgba(40, 8, 4, 0.55)), 
+        url("../img/banner/banner-padang.svg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* ---------- FOTO PRODUK ---------- */
+
+.foto-produk { aspect-ratio: 1 / 1; object-fit: cover; }
+
+.card { border: 0; border-radius: 0.75rem; overflow: hidden; }
+.card .card-title { color: var(--warna-utama); }
+
+/* ---------- TOMBOL WHATSAPP ---------- */
+.tombol-wa { width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; z-index: 1050; }
+
+/* ---------- LATIHAN MISI CAROUSEL ---------- */
+/* Tempel di PALING BAWAH style.css milikmu. */
+
+/* Semua slide setinggi 60% layar, supaya carousel tidak naik-turun saat slide berganti */
+.slide-carousel {
+    min-height: 60vh;
+}
+
+/* MISI 8 (tantangan): gambar banner kedua untuk slide 3.
+   Ganti nama file dengan banner keduamu (rasio lebar, tanpa teks). */
+.hero-2 {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../img/banner/banner-promo.jpg");
+    background-size: cover;
+    background-position: center;
+}
